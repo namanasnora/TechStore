@@ -27,7 +27,7 @@ A fully responsive, e-commerce front-end for a premium electronics store. Built 
 ## 📁 Project Structure
 
 ```
-ecommerce-frontend-techstore/
+TechStore/
 ├── index.html           # Markup & page structure
 ├── css/
 │   └── style.css        # All styles, animations, and responsive breakpoints
