@@ -4,12 +4,6 @@ A fully responsive, e-commerce front-end for a premium electronics store. Built 
 
 ---
 
-## 🌐 Live Demo
-
-**[https://ecommerce-frontend-techstore.netlify.app](https://ecommerce-frontend-techstore.netlify.app/)**
-
----
-
 ## 📸 Preview
 
 <img width="1891" height="857" alt="TechStore Screenshot" src="https://github.com/user-attachments/assets/2ccf0d07-06cb-4159-bff4-039294c607df" />
@@ -56,9 +50,9 @@ ecommerce-frontend-techstore/
 
 # Clone the repository
 
-git clone https://github.com/yasirrajput4/ecommerce-frontend-techstore.git
+git clone https://github.com/namanasnora/TechStore.git
 
-cd ecommerce-frontend-techstore
+cd TechStore
 
 open index.html
 ```
@@ -127,12 +121,6 @@ Each `<section>` starts at `opacity: 0; transform: translateY(20px)` and transit
 - [ ] Wishlist / favourites
 - [ ] Product image support (currently icon placeholders)
 - [ ] Dark mode toggle
-
----
-
-## 📄 License
-
-Open-source under the [MIT License](LICENSE).
 
 ---
 
